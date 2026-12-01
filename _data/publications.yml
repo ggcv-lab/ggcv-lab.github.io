@@ -1,0 +1,1420 @@
+# Generated from the CV LaTeX by scripts/cv2pubs.py. Edit the CV, then regenerate.
+sections:
+- id: journal
+  title: Peer-Reviewed Journal Papers
+  items:
+  - label: J38
+    key: prxiong2026integerplusplus
+    first_author: false
+    authors:
+    - name: Kezheng Xiong
+      me: false
+    - name: Shiyun Xu
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Sheng Ao
+      me: false
+    - name: Bisheng Yang
+      me: false
+    - name: Siqi Shen
+      me: false
+    - name: Chenglu Wen
+      me: false
+    - name: Cheng Wang
+      me: false
+    title: 'INTEGER++: Scalable Unsupervised Point Cloud Registration via Mining and Transferring Feature-Geometry Coherence'
+    venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+    details: pp. 1–18
+    year: '2026'
+    note: ''
+    doi: 10.1109/TPAMI.2026.3754044
+    url: ''
+    type: article
+  - label: J37
+    key: j38
+    first_author: false
+    authors:
+    - name: Jiaxin Lu
+      me: false
+    - name: Liangzhi Li
+      me: false
+    - name: Tingyu Zhang
+      me: false
+    - name: Gaoxiang Zhou
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Zongfan Bai
+      me: false
+    - name: Zongyi Liu
+      me: false
+    title: 'Coupled Registration and Change Detection for Remote Sensing Images: A Joint Optimization Framework'
+    venue: IEEE Transactions on Geoscience and Remote Sensing
+    details: vol. 64, p. 5646816
+    year: '2026'
+    note: ''
+    doi: 10.1109/TGRS.2026.3743933
+    url: ''
+    type: article
+  - label: J36
+    key: j37
+    first_author: false
+    authors:
+    - name: Dening Lu
+      me: false
+    - name: Qian Xie
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Jing Du
+      me: false
+    - name: William Xu
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Oversegmentation-based Efficient Semantic Annotation for Large-Scale LiDAR Point Clouds
+    venue: Expert Systems with Applications
+    details: p. 134503
+    year: '2026'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J35
+    key: j36
+    first_author: false
+    authors:
+    - name: Qianhuizi Guo
+      me: false
+    - name: Ling Han
+      me: false
+    - name: Qiuchang Xie
+      me: false
+    - name: Liangzhi Li
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Kyle Gao
+      me: true
+    title: 'NU-TSC: Weakly Supervised Forest/Non-Forest Mapping using Public Land Cover Products'
+    venue: IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing
+    details: ''
+    year: '2026'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J34
+    key: j35
+    first_author: false
+    authors:
+    - name: Nan Nan
+      me: false
+    - name: Liangzhi Li
+      me: false
+    - name: Ling Han
+      me: false
+    - name: Zongyi Liu
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Hongjie He
+      me: false
+    title: 'SGRA: A Spectro-Geometric Rectification Dual-Attention Transformer for Cross-Domain Building Change Detection'
+    venue: IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing
+    details: pp. 1–15
+    year: '2026'
+    note: ''
+    doi: 10.1109/JSTARS.2026.3722887
+    url: ''
+    type: article
+  - label: J33
+    key: J34
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    - name: Pranavi Kotta
+      me: false
+    - name: Linlin Lincoln Xu
+      me: false
+    - name: Jonathan Li
+      me: false
+    - name: David A. Clausi
+      me: false
+    title: 'Securing Multi-Agent GIS Systems: Risk Evaluation and Prompt Hardening Optimization'
+    venue: IEEE Geoscience and Remote Sensing Letters
+    details: ''
+    year: '2026'
+    note: Accepted
+    doi: ''
+    url: ''
+    type: article
+  - label: J32
+    key: J33
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    - name: Yina Gao
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Dening Lu
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: 'Neural Radiance Fields in 3D Vision: A Comprehensive Review'
+    venue: Computational Visual Media
+    details: pp. 1–55
+    year: '2026'
+    note: ''
+    doi: 10.26599/CVM.2026.9450535
+    url: ''
+    type: article
+  - label: J31
+    key: J32
+    first_author: false
+    authors:
+    - name: Yan Jia
+      me: false
+    - name: Quan Liu
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Chunqiao Song
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Zebiao Wu
+      me: false
+    - name: Yixiang Chen
+      me: false
+    title: High-Accuracy Water Level Estimation Using Super-Resolution Sentinel-1 Data
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 146, p. 105156
+    year: '2026'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J30
+    key: J31
+    first_author: false
+    authors:
+    - name: Shufan Zheng
+      me: false
+    - name: Chengming Ye
+      me: false
+    - name: Yong Li
+      me: false
+    - name: Qiang Xie
+      me: false
+    - name: Yuzhan Zhou
+      me: false
+    - name: Juan Deng
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Michael A Chapman
+      me: false
+    title: 'SaLSE-net: a self-attention-based local structure enhancement network for landslide point cloud segmentation'
+    venue: International Journal of Digital Earth
+    details: vol. 19, no. 1, p. 2595413
+    year: '2026'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J29
+    key: J30
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    - name: Dening Lu
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Liangzhi Li
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Michael A Chapman
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: 'Gaussian Building Mesh (GBM): Extract a Building’s 3D Mesh with Google Earth and Gaussian Splatting'
+    venue: 'Remote Sensing Applications: Society and Environment'
+    details: p. 101807
+    year: '2025'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J28
+    key: J28
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    - name: Dening Lu
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Liangzhi Li
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: 'Digital Buildings Analysis: 3D Modeling, GIS Integration, and Visual Descriptions Using Gaussian Splatting, ChatGPT/Deepseek, and Google Maps Platform'
+    venue: IEEE Geoscience and Remote Sensing Letters
+    details: vol. 22
+    year: '2025'
+    note: ''
+    doi: 10.1109/LGRS.2025.3606333
+    url: ''
+    type: article
+  - label: J27
+    key: J29
+    first_author: false
+    authors:
+    - name: Ziyi Chen
+      me: false
+    - name: Tingyu Li
+      me: false
+    - name: Dilong Li
+      me: false
+    - name: Jin Gou
+      me: false
+    - name: Cheng Wang
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Jonathan Li
+      me: false
+    - name: Zheng Gong
+      me: false
+    title: Leveraging Multi-View Images to Learn Domain-Invariant Discriminative Embeddings for Cross-View Geo-Localization
+    venue: IEEE Transactions on Circuits and Systems for Video Technology
+    details: ''
+    year: '2025'
+    note: ''
+    doi: 10.1109/TCSVT.2025.3613262
+    url: ''
+    type: article
+  - label: J26
+    key: J27
+    first_author: false
+    authors:
+    - name: Dening Lu
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Jonathan Li
+      me: false
+    - name: Dedong Zhang
+      me: false
+    - name: Linlin Xu
+      me: false
+    title: Exploring Token Serialization for Mamba-based LiDAR Point Cloud Segmentation
+    venue: IEEE Transactions on Geoscience and Remote Sensing
+    details: vol. 63
+    year: '2025'
+    note: ''
+    doi: 10.1109/TGRS.2025.3605383
+    url: ''
+    type: article
+  - label: J25
+    key: J26
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    - name: Dening Lu
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Liangzhi Li
+      me: false
+    - name: Nan Chen
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: 'Instructor-Worker Large Language Model System for Policy Recommendation: a Case Study on Air Quality Analysis of the January 2025 Los Angeles Wildfires'
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 143, p. 104774
+    year: '2025'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J24
+    key: J25
+    first_author: false
+    authors:
+    - name: Dening Lu
+      me: false
+    - name: Jun Zhou
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Linlin Xu
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: '3DLST: 3D Learnable Supertoken Transformer for LiDAR Point Cloud Scene Segmentation'
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 140, p. 104572
+    year: '2025'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J23
+    key: J24
+    first_author: false
+    authors:
+    - name: Jing Du
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Lingfei Ma
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: John Zelek
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: '3D semantic segmentation: Cluster-based sampling and proximity hashing for novel class discovery'
+    venue: ISPRS Journal of Photogrammetry and Remote Sensing
+    details: vol. 223, pp. 274–295
+    year: '2025'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J22
+    key: J23
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    - name: Dening Lu
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Enhanced 3D Urban Scene Reconstruction and Point Cloud Densification using Gaussian Splatting and Google Earth Imagery
+    venue: IEEE Transactions on Geoscience and Remote Sensing
+    details: vol. 63
+    year: '2025'
+    note: ''
+    doi: 10.1109/TGRS.2025.3536169
+    url: ''
+    type: article
+  - label: J21
+    key: J22
+    first_author: false
+    authors:
+    - name: Dening Lu
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Jun Zhou
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Zheng Gong
+      me: false
+    - name: Dedong Zhang
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: '3D-UMamba: 3D U-Net with State Space Model for LiDAR Point Cloud Segmentation'
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 136, p. 104401
+    year: '2025'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J20
+    key: J21
+    first_author: false
+    authors:
+    - name: Ziyi Chen
+      me: false
+    - name: Huayou Wang
+      me: false
+    - name: Xinyuan Wu
+      me: false
+    - name: Jing Wang
+      me: false
+    - name: Xinrui Lin
+      me: false
+    - name: Cheng Wang
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Michael Chapman
+      me: false
+    - name: Dilong Li
+      me: false
+    title: 'Object detection in aerial images using DOTA dataset: A survey'
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 134, p. 104208
+    year: '2024'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J19
+    key: '-3'
+    first_author: false
+    authors:
+    - name: Nannan Yang
+      me: false
+    - name: Liangzhi Li
+      me: false
+    - name: Ling Han
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Songjie Qu
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Retrieving heavy metal concentrations in urban soil using satellite hyperspectral imagery
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 132, p. 104079
+    year: '2024'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J18
+    key: '-2'
+    first_author: false
+    authors:
+    - name: Dening Lu
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Qian Xie
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: '3DGTN: 3-D dual-attention GLocal transformer network for point cloud classification and segmentation'
+    venue: IEEE Transactions on Geoscience and Remote Sensing
+    details: vol. 62, pp. 1–13
+    year: '2024'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J17
+    key: J18
+    first_author: false
+    authors:
+    - name: Dening Lu
+      me: false
+    - name: Jun Zhou
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Jing Du
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Dynamic clustering transformer network for point cloud segmentation
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 128, p. 103791
+    year: '2024'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J16
+    key: '-1'
+    first_author: false
+    authors:
+    - name: Yuwei Cai
+      me: false
+    - name: Bingxu Hu
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Hongzhang Xu
+      me: false
+    - name: Ying Zhang
+      me: false
+    - name: Saied Pirasteh
+      me: false
+    - name: Xiuqing Wang
+      me: false
+    - name: Wenping Chen
+      me: false
+    - name: Huxiong Li
+      me: false
+    title: 'Automatic error correction: Improving annotation quality for model optimization in oil-exploration related land disturbances mapping'
+    venue: The Egyptian Journal of Remote Sensing and Space Sciences
+    details: vol. 27, no. 1, pp. 108–119
+    year: '2024'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J15
+    key: '0'
+    first_author: false
+    authors:
+    - name: Zheng Gong
+      me: false
+    - name: Rui He
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Guorong Cai
+      me: false
+    title: Scene-aware Online Calibration of LiDAR and Cameras for Driving Systems
+    venue: IEEE Transactions on Instrumentation and Measurement
+    details: pp. 1–1
+    year: '2023'
+    note: ''
+    doi: 10.1109/tim.2023.3342241
+    url: http://dx.doi.org/10.1109/TIM.2023.3342241
+    type: article
+  - label: J14
+    key: '1'
+    first_author: false
+    authors:
+    - name: Liangzhi Li
+      me: false
+    - name: Ling Han
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Hongjie He
+      me: false
+    - name: Lanying Wang
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Coarse-to-fine matching via cross fusion of satellite images
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 125, p. 103574
+    year: '2023'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J13
+    key: '2'
+    first_author: false
+    authors:
+    - name: Liangzhi Li
+      me: false
+    - name: Ling Han
+      me: false
+    - name: Ming Liu
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Hongjie He
+      me: false
+    - name: Langying Wang
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: SAR-Optical Image Matching with Semantic Position Probability Distribution
+    venue: IEEE Transactions on Geoscience and Remote Sensing
+    details: ''
+    year: '2023'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J12
+    key: '3'
+    first_author: false
+    authors:
+    - name: Ziyi Chen
+      me: false
+    - name: Yuhua Luo
+      me: false
+    - name: Yiping Chen
+      me: false
+    - name: Jing Wang
+      me: false
+    - name: Dilong Li
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Cheng Wang
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: 'BrGAN: Blur Resist Generative Adversarial Network With Multiple Joint Dilated Residual Convolutions for Chlorophyll Color Image Restoration'
+    venue: IEEE Transactions on Geoscience and Remote Sensing
+    details: vol. 61, pp. 1–12
+    year: '2023'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J11
+    key: '4'
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    - name: Hongjie He
+      me: false
+    - name: Dening Lu
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Lingfei Ma
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: 'Optimizing and Evaluating Swin Transformer for Aircraft Classification: Analysis and Generalizability of the MTARSI Dataset'
+    venue: IEEE Access
+    details: vol. 10, pp. 134427–134439
+    year: '2022'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J10
+    key: '5'
+    first_author: false
+    authors:
+    - name: Xiangda Lei
+      me: false
+    - name: Haiyan Guan
+      me: false
+    - name: Lingfei Ma
+      me: false
+    - name: Yongtao Yu
+      me: false
+    - name: Zhen Dong
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Mahmoud Reza Delavar
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: 'WSPointNet: A multi-branch weakly supervised learning network for semantic segmentation of large-scale mobile laser scanning point clouds'
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 115, p. 103129
+    year: '2022'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J9
+    key: '7'
+    first_author: false
+    authors:
+    - name: Dening Lu
+      me: false
+    - name: Qian Xie
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Linlin Xu
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: '3DCTN: 3D convolution-transformer network for point cloud classification'
+    venue: IEEE Transactions on Intelligent Transportation Systems
+    details: vol. 23, no. 12, pp. 24854–24865
+    year: '2022'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J8
+    key: '8'
+    first_author: false
+    authors:
+    - name: Wei Liu
+      me: false
+    - name: Jiawei Liu
+      me: false
+    - name: Zhipeng Luo
+      me: false
+    - name: Hongbin Zhang
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Jonathan Li
+      me: false
+    title: Weakly supervised high spatial resolution land cover mapping based on self-training with weighted pseudo-labels
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 112, p. 102931
+    year: ''
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J7
+    key: '9'
+    first_author: false
+    authors:
+    - name: Yi Lin
+      me: false
+    - name: Tinghui Zhang
+      me: false
+    - name: Xuanqi Liu
+      me: false
+    - name: Jie Yu
+      me: false
+    - name: Jonathan Li
+      me: false
+    - name: Kyle Gao
+      me: true
+    title: Dynamic monitoring and modeling of the growth-poverty-inequality trilemma in the Nile River Basin with consistent night-time data (2000–2020)
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 112, p. 102903
+    year: '2022'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J6
+    key: '10'
+    first_author: false
+    authors:
+    - name: Hongjie He
+      me: false
+    - name: Hongzhang Xu
+      me: false
+    - name: Ying Zhang
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Huxiong Li
+      me: false
+    - name: Lingfei Ma
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Mask R-CNN based automated identification and extraction of oil well sites
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 112, p. 102875
+    year: '2022'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J5
+    key: '12'
+    first_author: false
+    authors:
+    - name: Hongjie He
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Weikai Tan
+      me: false
+    - name: Lanying Wang
+      me: false
+    - name: Nan Chen
+      me: false
+    - name: Lingfei Ma
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Super-resolving and composing building dataset using a momentum spatial-channel attention residual feature aggregation network
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 111, p. 102826
+    year: '2022'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J4
+    key: '13'
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    - name: Mengge Chen
+      me: false
+    - name: Sarah Narges Fatholahi
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Hongzhang Xu
+      me: false
+    - name: José Marcato Junior
+      me: false
+    - name: Wesley Nunes Gonçalves
+      me: false
+    - name: Michael A Chapman
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: A region-based deep learning approach to instance segmentation of aerial orthoimagery for building rooftop extraction
+    venue: Geomatica
+    details: vol. 75, no. 1, pp. 148–164
+    year: '2022'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J3
+    key: '14'
+    first_author: false
+    authors:
+    - name: Hongjie He
+      me: false
+    - name: Zijian Jiang
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Sarah Narges Fatholahi
+      me: false
+    - name: Weikai Tan
+      me: false
+    - name: Bingxu Hu
+      me: false
+    - name: Hongzhang Xu
+      me: false
+    - name: Michael A Chapman
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: 'Waterloo building dataset: A city-scale vector building dataset for mapping building footprints using aerial orthoimagery'
+    venue: Geomatica
+    details: vol. 75, no. 3, pp. 99–115
+    year: '2022'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J2
+    key: '15'
+    first_author: false
+    authors:
+    - name: Peiran Zhao
+      me: false
+    - name: Haiyan Guan
+      me: false
+    - name: Dilong Li
+      me: false
+    - name: Yongtao Yu
+      me: false
+    - name: Hanyun Wang
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: José Marcato Junior
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Airborne multispectral LiDAR point cloud classification with a feature Reasoning-based graph convolution network
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 105, p. 102634
+    year: '2021'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: J1
+    key: '16'
+    first_author: false
+    authors:
+    - name: Nan Chen
+      me: false
+    - name: Lichun Sui
+      me: false
+    - name: Biao Zhang
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Yandong Li
+      me: false
+    - name: José Marcato Junior
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Fusion of Hyperspectral-Multispectral images joining Spatial-Spectral Dual-Dictionary and structured sparse Low-rank representation
+    venue: International Journal of Applied Earth Observation and Geoinformation
+    details: vol. 104, p. 102570
+    year: '2021'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+- id: conference
+  title: Peer-Reviewed Conference Papers
+  items:
+  - label: C14
+    key: c16
+    first_author: false
+    authors:
+    - name: Quanyun Wu
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Daniel Long
+      me: false
+    - name: David A. Clausi
+      me: false
+    - name: Jonathan Li
+      me: false
+    - name: Yuhao Chen
+      me: false
+    title: 'KitchenTwin: Semantically and Geometrically Grounded 3D Kitchen Digital Twins'
+    venue: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPR-W)
+    details: ''
+    year: '2026'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C13
+    key: C15
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    - name: Joel Cumming
+      me: false
+    - name: Jonathan Li
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: David A. Clausi
+      me: false
+    title: 'Risk-Aware LLM Agents for Geospatial Data Retrieval: Design and Preliminary Adversarial Evaluation'
+    venue: The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences
+    details: ''
+    year: '2026'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C12
+    key: pr20264
+    first_author: false
+    authors:
+    - name: David Szczecina
+      me: false
+    - name: Niloofar Azad
+      me: false
+    - name: Hudson Sun
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Anthony Bertnyk
+      me: false
+    - name: Lincoln Linlin Xu
+      me: false
+    title: 'Sparse Data Tree Canopy Segmentation: Fine-Tuning Leading Pretrained Models on Only 150 Images'
+    venue: Proceedings of the IEEE International Geoscience and Remote Sensing Symposium (IGARSS 2026)
+    details: ''
+    year: '2026'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C11
+    key: pr20261
+    first_author: false
+    authors:
+    - name: Quanyun Wu
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Wentao Sun
+      me: false
+    - name: Zhengsen Xu
+      me: false
+    - name: Hudson Sun
+      me: false
+    - name: Linlin Xu
+      me: false
+    - name: Yuhao Chen
+      me: false
+    - name: David A. Clausi
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Rapid Forest Fuel Load Estimation via Virtual Remote Sensing and Metric-Scale Feed-Forward 3D Reconstruction
+    venue: Proceedings of the IEEE International Geoscience and Remote Sensing Symposium (IGARSS 2026)
+    details: ''
+    year: '2026'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C10
+    key: pr20262
+    first_author: false
+    authors:
+    - name: Hudson Sun
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Quanyun Wu
+      me: false
+    - name: Niloofar Azad
+      me: false
+    - name: Lincoln Linlin Xu
+      me: false
+    - name: David A. Clausi
+      me: false
+    title: Label-Free Forest–Urban Segmentation Using AlphaEarth Foundations
+    venue: Proceedings of the IEEE International Geoscience and Remote Sensing Symposium (IGARSS 2026)
+    details: ''
+    year: '2026'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C9
+    key: c8
+    first_author: false
+    authors:
+    - name: Xun Huang
+      me: false
+    - name: Ziyu Xu
+      me: false
+    - name: Hai Wu
+      me: false
+    - name: Jinlong Wang
+      me: false
+    - name: Qiming Xia
+      me: false
+    - name: Yan Xia
+      me: false
+    - name: Jonathan Li
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Chenglu Wen
+      me: false
+    - name: Cheng Wang
+      me: false
+    title: 'L4DR: LiDAR-4DRadar Fusion for Weather-Robust 3D Object Detection'
+    venue: AAAI Conference on Artificial Intelligence (AAAI-25)
+    details: ''
+    year: '2025'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C8
+    key: c0
+    first_author: false
+    authors:
+    - name: Nan Chen
+      me: false
+    - name: Biao Zhang
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Zhouzhou Liu
+      me: false
+    - name: Kyle Gao
+      me: true
+    title: Synchronizing Spatiotemporal Reflectance Fusion via Dual Bayesian Nonparametric Inference and Explicit Downsampling
+    venue: IGARSS 2024-2024 IEEE International Geoscience and Remote Sensing Symposium
+    details: pp. 10358–10362
+    year: '2024'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C7
+    key: c1
+    first_author: false
+    authors:
+    - name: Deliang Chen
+      me: false
+    - name: Jianbo Xiao
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Yanyan Lu
+      me: false
+    - name: Sarah Fatholahi
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Natural Language Aided Remote Sensing Image Few-Shot Classification
+    venue: IGARSS 2023-2023 IEEE International Geoscience and Remote Sensing Symposium
+    details: pp. 6298–6301
+    year: '2023'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C6
+    key: c2
+    first_author: false
+    authors:
+    - name: Xuanchen Liu
+      me: false
+    - name: Shuxin Qiao
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Hongjie He
+      me: false
+    - name: Lingfei Ma
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Nighttime Light Missing Data Retrieval Using Modis Version 6 Satellite Data and Mask Dilated Partial Convolutional Neural Network
+    venue: IGARSS 2023-2023 IEEE International Geoscience and Remote Sensing Symposium
+    details: pp. 2989–2992
+    year: '2023'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C5
+    key: c3
+    first_author: false
+    authors:
+    - name: Deliang Chen
+      me: false
+    - name: Taotao Cheng
+      me: false
+    - name: Yanyan Lu
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Sarah Fatholahi
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Research on Fast Detection Method of Wind Turbine in Remote Sensing Image Land Area Based on YOLO
+    venue: IGARSS 2023-2023 IEEE International Geoscience and Remote Sensing Symposium
+    details: pp. 2823–2826
+    year: '2023'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C4
+    key: '11'
+    first_author: false
+    authors:
+    - name: Hongjie He
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Weikai Tan
+      me: false
+    - name: Lanya Wang
+      me: false
+    - name: Sarah Narges Fatholahi
+      me: false
+    - name: Nan Chen
+      me: false
+    - name: Michael A Chapman
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: Impact of Deep Learning-Based Super-Resolution on Building Footprint Extraction
+    venue: The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences
+    details: vol. 43, pp. 31–37
+    year: '2022'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: C3
+    key: c-1
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    - name: Shane R. Koscielniak
+      me: false
+    title: Beam-Beam Resonance Widths in the HL-LHC, and Reduction by Phasing of Interaction Points
+    venue: Proc. 13th International Particle Accelerator Conference (IPAC'22)
+    details: pp. 2280–2283
+    year: '2022'
+    note: ''
+    doi: 10.18429/JACoW-IPAC2022-WEPOMS019
+    url: ''
+    type: inproceedings
+  - label: C2
+    key: c4
+    first_author: false
+    authors:
+    - name: Hongjie He
+      me: false
+    - name: Ke Yang
+      me: false
+    - name: Yuwei Cai
+      me: false
+    - name: et al.
+      me: false
+    title: The impact of data volume on performance of deep learning based building rooftop extraction using very high spatial resolution aerial images
+    venue: 2021 IEEE International Geoscience and Remote Sensing Symposium IGARSS
+    details: pp. 1343–1346
+    year: '2021'
+    note: ''
+    doi: ''
+    url: ''
+    type: inproceedings
+  - label: C1
+    key: c10
+    first_author: false
+    authors:
+    - name: Hongjie He
+      me: false
+    - name: Zijian Jiang
+      me: false
+    - name: Weikai Tan
+      me: false
+    - name: Yuwei Cai
+      me: false
+    - name: Sarah Narges Fatholahi
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Hongzhang Xu
+      me: false
+    - name: Bingxu Hu
+      me: false
+    - name: Liyuan Qing
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: 'Waterloo Building Dataset: A large-scale very-high-spatial-resolution image dataset for building rooftop extraction'
+    venue: Abstracts of the ICA
+    details: vol. 3, pp. 1–2
+    year: '2021'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+- id: preprint
+  title: Preprints Under Peer Review
+  items:
+  - label: PR2
+    key: pr3
+    first_author: false
+    authors:
+    - name: Yiran Lu
+      me: false
+    - name: Hongjie He
+      me: false
+    - name: Fei Zhu
+      me: false
+    - name: Jing Li
+      me: false
+    - name: Liangzhi Li
+      me: false
+    - name: Ting Han
+      me: false
+    - name: Yue Zhou
+      me: false
+    - name: Zixuan Wang
+      me: false
+    - name: Zhengsen Xu
+      me: false
+    - name: Lincoln Linlin Xu
+      me: false
+    - name: Dening Lu
+      me: false
+    - name: Jing Du
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Michael A. Chapman
+      me: false
+    - name: Jonathan Li
+      me: false
+    title: 'Remote Sensing Vision-Language Models: A Survey Across Optical RGB, Multispectral, Hyperspectral, and SAR Imagery'
+    venue: IEEE Geoscience and Remote Sensing Magazine
+    details: ''
+    year: ''
+    note: Submitted, major revision
+    doi: ''
+    url: ''
+    type: article
+  - label: PR1
+    key: pr5
+    first_author: false
+    authors:
+    - name: Javier Noa Turnes
+      me: false
+    - name: Muhammed Patel
+      me: false
+    - name: Fernando J. Pena Cantu
+      me: false
+    - name: Kyle Gao
+      me: true
+    - name: Linlin Xu
+      me: false
+    - name: David A. Clausi
+      me: false
+    title: 'Is Pre-training Enough? SAR-IceFM: Towards Multi-Task Foundation Models for Sea Ice Classification'
+    venue: ''
+    details: ''
+    year: '2026'
+    note: Submitted, major revision
+    doi: ''
+    url: ''
+    type: unpublished
+- id: thesis
+  title: Theses
+  items:
+  - label: O2
+    key: t2
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    title: Towards Urban Digital Twins With Gaussian Splatting, Large-Language-Models, and Cloud Mapping Services
+    venue: PhD Thesis
+    details: ''
+    year: '2025'
+    note: ''
+    doi: ''
+    url: ''
+    type: article
+  - label: O1
+    key: t
+    first_author: true
+    authors:
+    - name: Kyle Gao
+      me: true
+    title: Beam-Beam Resonance Widths in the HL-LHC, and Reduction by Phasing of Interaction Points
+    venue: Msc Thesis
+    details: ''
+    year: '2020'
+    note: ''
+    doi: ''
+    url: ''
+    type: article

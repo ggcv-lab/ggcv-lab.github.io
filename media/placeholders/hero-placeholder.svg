@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 900" width="2400" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f3e4e"/><stop offset="1" stop-color="#52606d"/></linearGradient></defs>
+  <rect width="2400" height="900" fill="url(#g)"/>
+  <rect x="16" y="16" width="2368" height="868" fill="none" stroke="#9aa5b1" stroke-width="6" stroke-dasharray="40 26"/>
+  <text x="2340" y="850" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="44" fill="#9aa5b1">Hero image or video placeholder</text>
+</svg>

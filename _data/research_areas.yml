@@ -1,0 +1,37 @@
+# Research areas shown on the Home and Research pages.
+# Media: leave a path empty ("") to show a placeholder. Put files in media/research/<area>/,
+# e.g. cover: /media/research/geometric/cover.jpg, video: /media/research/geometric/demo.mp4
+# selected: bib keys from cv_latex/refs.bib (see "key" in _data/publications.yml).
+
+- id: geometric
+  title: Geometric Computer Vision
+  tagline: AI methods for photogrammetry and 3D reconstruction.
+  focus:
+    - Geometric foundation models
+    - World models
+    - Gaussian splatting
+    - Representation learning
+  applications:
+    - Large-scale 3D modelling of cities
+    - Autonomous systems
+    - Physical AI
+  cover: ""         # /media/research/geometric/cover.jpg
+  video: ""         # /media/research/geometric/demo.mp4
+  video_poster: ""  # /media/research/geometric/demo-poster.jpg
+  selected: ["prxiong2026integerplusplus", "J33", "J30", "J23", "c16", "pr20261"]
+
+- id: geospatial
+  title: Geospatial Computer Vision
+  tagline: AI methods for studying satellite images and other large-scale geospatial data.
+  focus:
+    - Geospatial foundation models and embeddings
+    - Efficient on-board object detection for satellites
+    - Optical, multispectral, and SAR imagery
+  applications:
+    - Wildfire and disaster monitoring
+    - Crop monitoring
+    - Surveying of natural environments
+  cover: ""         # /media/research/geospatial/cover.jpg
+  video: ""         # /media/research/geospatial/demo.mp4
+  video_poster: ""  # /media/research/geospatial/demo-poster.jpg
+  selected: ["pr20262", "J26", "j38", "J32", "J21", "pr20264", "2"]

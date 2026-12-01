@@ -1,0 +1,20 @@
+{% include base_path %}{% assign lab = site.data.lab %}
+<footer class="lab-footer">
+  <div class="lab-container lab-footer__grid">
+    <div>
+      <p class="lab-footer__name">{{ lab.name }}</p>
+      <p><a href="{{ lab.group_url }}">{{ lab.group }}</a><br>
+      <a href="{{ lab.department_url }}">{{ lab.department }}</a><br>
+      <a href="{{ lab.university_url }}">{{ lab.university }}</a>, {{ lab.location }}</p>
+    </div>
+    <div>
+      <p class="lab-footer__head">Contact</p>
+      <p><a href="mailto:{{ lab.email }}">{{ lab.email }}</a></p>
+    </div>
+    <div>
+      <p class="lab-footer__head">Explore</p>
+      <ul>{% for link in site.data.navigation.main %}<li><a href="{{ base_path }}{{ link.url }}">{{ link.title }}</a></li>{% endfor %}</ul>
+    </div>
+  </div>
+  <div class="lab-container lab-footer__bottom">© {{ site.time | date: '%Y' }} {{ lab.name }}</div>
+</footer>

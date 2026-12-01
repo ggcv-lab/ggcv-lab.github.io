@@ -1,0 +1,22 @@
+{% include base_path %}{% assign lab = site.data.lab %}
+<header class="lab-header">
+  <div class="lab-container lab-header__inner">
+    <a class="lab-brand" href="{{ base_path }}/">
+      <img class="lab-brand__logo" src="{% if lab.logo != '' %}{{ base_path }}{{ lab.logo }}{% else %}{{ base_path }}/media/logo/logo-placeholder.svg{% endif %}" alt="{{ lab.name }} logo">
+      <span class="lab-brand__text">
+        <span class="lab-brand__name">{{ lab.name }}</span>
+        <span class="lab-brand__sub">{{ lab.group }} · {{ lab.university }}</span>
+      </span>
+    </a>
+    <input type="checkbox" id="lab-nav-toggle" class="lab-nav__toggle">
+    <label for="lab-nav-toggle" class="lab-nav__burger" aria-label="Menu"><span></span><span></span><span></span></label>
+    <nav class="lab-nav">
+      <ul>
+        {% for link in site.data.navigation.main %}
+        <li><a href="{{ base_path }}{{ link.url }}"{% if page.url contains link.url %} class="active"{% endif %}>{{ link.title }}</a></li>
+        {% endfor %}
+        <li id="theme-toggle"><a role="button" aria-label="Toggle theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true"></i></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

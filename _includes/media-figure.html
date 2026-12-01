@@ -1,0 +1,13 @@
+{% include base_path %}{% assign kind = include.kind | default: "image" %}
+<figure class="media-figure">
+{% if include.src and include.src != "" %}
+  {% if kind == "video" %}
+  <video src="{{ base_path }}{{ include.src }}"{% if include.poster and include.poster != "" %} poster="{{ base_path }}{{ include.poster }}"{% endif %} autoplay muted loop playsinline controls></video>
+  {% else %}
+  <img src="{{ base_path }}{{ include.src }}" alt="{{ include.alt }}" loading="lazy">
+  {% endif %}
+{% else %}
+  <img src="{{ base_path }}/media/placeholders/{{ kind }}-placeholder.svg" alt="{{ kind }} placeholder" loading="lazy">
+  {% if include.hint %}<figcaption>Placeholder: add <code>{{ include.hint }}</code></figcaption>{% endif %}
+{% endif %}
+</figure>

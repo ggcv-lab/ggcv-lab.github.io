@@ -1,0 +1,20 @@
+{% include base_path %}{% assign lab = site.data.lab %}
+<section class="lab-hero">
+  <div class="lab-hero__media">
+    {% if lab.hero_video != "" %}
+      <video src="{{ base_path }}{{ lab.hero_video }}"{% if lab.hero_image != "" %} poster="{{ base_path }}{{ lab.hero_image }}"{% endif %} autoplay muted loop playsinline></video>
+    {% elsif lab.hero_image != "" %}
+      <img src="{{ base_path }}{{ lab.hero_image }}" alt="">
+    {% else %}
+      <img src="{{ base_path }}/media/placeholders/hero-placeholder.svg" alt="Hero image or video placeholder">
+    {% endif %}
+  </div>
+  <div class="lab-container lab-hero__content">
+    <p class="lab-hero__kicker">{{ lab.group }} · {{ lab.department }} · {{ lab.university }}</p>
+    <h1>{{ lab.name }}</h1>
+    <p class="lab-hero__tagline">{{ lab.tagline }}</p>
+    <p class="lab-hero__actions">
+      <a class="lab-btn" href="{{ base_path }}/research/">Our research</a>
+    </p>
+  </div>
+</section>

@@ -1,0 +1,13 @@
+{% include base_path %}
+<div class="group-cards">
+{% for area in site.data.research_areas %}
+  <div class="group-card">
+    {% include media-figure.html src=area.cover alt=area.title %}
+    <div class="group-card__body">
+      <h3><a href="{{ base_path }}/research/#{{ area.id }}">{{ area.title }}</a></h3>
+      <p>{{ area.tagline }}</p>
+      <ul class="lab-chips">{% for f in area.focus %}<li>{{ f }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+{% endfor %}
+</div>

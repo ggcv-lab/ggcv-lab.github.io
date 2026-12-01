@@ -1,21 +1,21 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Prof. Kyle Gao - Remote Sensing and 3D Vision"
+title                    : "Geospatial and Geometric Computer Vision Lab"
 title_separator          : "-"
-name                     : &name "Prof. Kyle Gao"
-description              : &description "Assistant Professor, Aalto University, Department of Built Environment"
-url                      : https://kyle-gao.github.io
+name                     : &name "Geospatial and Geometric Computer Vision Lab"
+description              : &description "Geospatial and Geometric Computer Vision Lab, Geoinformatics Group, Aalto University."
+url                      : https://ggcv-lab.github.io
 baseurl                  : ""
-repository               : "https://github.com/kyle-gao/kyle-gao.github.io"  # Update with your GitHub repo
+repository               : "https://github.com/ggcv-lab/ggcv-lab.github.io"
 
 # Site Author
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Prof. Kyle Gao"
+  name             : "Kyle Gao"
   pronouns         :
-  bio              : "Remote sensing, GeoAI, 3D computer vision, agentic systems, and digital twins, for studying built and natural environments."
+  bio              : "AI and computer vision for studying built and natural environments."
   location         : "Espoo, Finland"
   employer         : "Aalto University"
   uri              :
@@ -24,10 +24,10 @@ author:
   # Academic websites
   academia         :
   arxiv            :
-  googlescholar    : "https://scholar.google.ca/citations?user=F-NPRk0AAAAJ&hl=en"
+  googlescholar    :   # PI links are in _data/people.yml
   inspire-hep      :
   impactstory      :
-  orcid            : "https://orcid.org/0000-0002-8320-6308"
+  orcid            :
   semantic         :
   pubmed           :
   researchgate     :
@@ -170,6 +170,9 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - REORGANIZATION.md
+  - cv_latex
+  - scripts
   - tmp
   - vendor
 keep_files:
@@ -199,7 +202,7 @@ kramdown:
 # Collections
 collections:
   teaching:
-    output: true
+    output: false   # teaching page removed; items kept in _teaching/
     permalink: /:collection/:path/
   publications:
     output: true
@@ -217,8 +220,8 @@ defaults:
       path: ""
       type: posts
     values:
-      layout: single
-      author_profile: true
+      layout: lab
+      author_profile: false
       read_time: true
       comments: true
       share: true
@@ -227,14 +230,14 @@ defaults:
       path: ""
       type: pages
     values:
-      layout: single
-      author_profile: true
+      layout: lab
+      author_profile: false
   - scope:
       path: ""
       type: teaching
     values:
-      layout: single
-      author_profile: true
+      layout: lab
+      author_profile: false
       share: true
       comments: true
   - scope:

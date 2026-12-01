@@ -1,0 +1,37 @@
+---
+layout: compress
+---
+{% include base_path %}
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
+  <body class="lab">
+    {% include lab-header.html %}
+    {% if page.hero %}
+      {% include lab-hero.html %}
+    {% else %}
+      {% assign banner = page.banner | default: site.data.lab.default_banner %}
+      <section class="lab-pagehead">
+        <div class="lab-pagehead__media">
+          <img src="{% if banner and banner != '' %}{{ base_path }}{{ banner }}{% else %}{{ base_path }}/media/placeholders/banner-placeholder.svg{% endif %}" alt="">
+        </div>
+        <div class="lab-container lab-pagehead__content">
+          {% if page.collection == "posts" %}<p class="lab-pagehead__kicker"><a href="{{ base_path }}/news/">News</a> · {{ page.date | date: "%B %Y" }}</p>{% endif %}
+          <h1>{{ page.title }}</h1>
+          {% if page.subtitle %}<p class="lab-pagehead__sub">{{ page.subtitle }}</p>{% endif %}
+        </div>
+      </section>
+    {% endif %}
+    <main class="lab-main">
+      <div class="lab-container">
+        {{ content }}
+        {% if page.collection == "posts" %}<p class="lab-back"><a href="{{ base_path }}/news/">← All news</a></p>{% endif %}
+      </div>
+    </main>
+    {% include lab-footer.html %}
+    {% include scripts.html %}
+  </body>
+</html>

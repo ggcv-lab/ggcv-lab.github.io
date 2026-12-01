@@ -1,0 +1,18 @@
+# Lab identity, used by the header, hero, and footer.
+name: Geospatial and Geometric Computer Vision Lab
+group: Geoinformatics Group
+group_url: https://www.aalto.fi/en/department-of-built-environment/geoinformatics
+department: Department of Built Environment
+department_url: https://www.aalto.fi/en/department-of-built-environment
+university: Aalto University
+university_url: https://www.aalto.fi/en
+location: Espoo, Finland
+email: kyle.gao@aalto.fi
+tagline: AI and computer vision for studying built and natural environments.
+# Media: leave "" to show a placeholder.
+logo: ""          # /media/logo/logo.svg (or .png), shown in the header
+hero_image: ""    # /media/hero.jpg, wide image (about 2400 x 900 px)
+hero_video: ""    # /media/hero.mp4, short muted loop; hero_image is used as its poster
+# Page banners: wide images (about 2400 x 500 px) in media/banners/.
+# A page can set its own with "banner: /media/banners/<name>.jpg" in its front matter.
+default_banner: ""

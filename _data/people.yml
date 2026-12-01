@@ -1,0 +1,52 @@
+# Lab members. Photos go in media/people/ (square, about 400 x 400 px);
+# leave photo empty ("") to show a placeholder.
+
+pi:
+  id: kyle-gao
+  name: Kyle Gao
+  title: Tenure Track Assistant Professor of Geoinformatics
+  photo: /images/profile.png
+  roles:
+    - Lab Lead
+    - Associate Editor, IEEE Geoscience and Remote Sensing Letters
+    - Visiting Scholar, University of Cambridge
+  bio: |
+    I’m **Kyle (Yilin) Gao**, a **Tenure Track Assistant Professor of Geoinformatics** in the Department of Built Environment at **Aalto University**, and a **Visiting Scholar** in the Department of Computer Science and Technology at the **University of Cambridge**. I also serve as an **Associate Editor** of *IEEE Geoscience and Remote Sensing Letters*.
+
+    I completed my PhD in Systems Design Engineering at the **University of Waterloo** in May 2025, followed by a one year postdoctoral appointment in the same department, where I held an **NSERC CPRA Fellowship**, and was awarded a **Schmidt AI in Science Fellowship**. I have a background in mathematical physics from my undergraduate and master's studies.
+  links:
+    - label: CV
+      url: /files/CV_Gao.pdf
+    - label: Google Scholar
+      url: https://scholar.google.ca/citations?user=F-NPRk0AAAAJ&hl=en
+    - label: ORCID
+      url: https://orcid.org/0000-0002-8320-6308
+    - label: GitHub
+      url: https://github.com/kyle-gao
+    - label: Email
+      url: mailto:kyle.gao@aalto.fi
+
+groups:
+  - title: PhD Students
+    members:
+      - name: Jingong Chen
+        role: PhD student (incoming)
+        photo: ""
+      - name: Markus Sarlin
+        role: PhD student
+        note: Co-supervised with MeMo
+        note_url: https://www.aalto.fi/en/department-of-built-environment/memo-research-institute-of-measuring-and-modeling-for-the-built-environment
+        photo: ""
+      - name: Mathias Ingman
+        role: PhD student
+        photo: ""
+  - title: Master's Students
+    members:
+      - name: Villi Salmi
+        role: MSc student
+        photo: ""
+      - name: Joy Wu
+        role: MSc student
+        photo: ""
+  - title: Alumni
+    members: []
