@@ -16,7 +16,7 @@ redirect_from:
 {% for area in site.data.research_areas %}{% assign demo = false %}{% for pr in area.projects %}{% if pr.id == lab.featured_project %}{% assign demo = pr %}{% endif %}{% endfor %}
 <section class="lab-feature">
   {% if demo %}<iframe class="lab-demo" src="{{ base_path }}{{ demo.demo }}" title="{{ demo.title }}: interactive demo" loading="lazy" allow="fullscreen"></iframe>
-  {% elsif area.video and area.video != "" %}<video class="lab-autoplay" src="{{ base_path }}{{ area.video }}"{% if area.video_poster and area.video_poster != "" %} poster="{{ base_path }}{{ area.video_poster }}"{% endif %} muted loop playsinline preload="none"></video>{% endif %}
+  {% elsif area.video and area.video != "" %}<video class="lab-autoplay" src="{{ base_path }}{{ area.video }}"{% if area.video_poster and area.video_poster != "" %} poster="{{ base_path }}{{ area.video_poster }}"{% endif %} muted autoplay loop playsinline preload="metadata"></video>{% endif %}
   <h3><a href="{{ base_path }}/research/#{{ area.id }}">{{ area.title }}</a></h3>
   <p>{{ area.tagline }}</p>
   <p><a href="{{ base_path }}/research/#{{ area.id }}">More &rarr;</a></p>

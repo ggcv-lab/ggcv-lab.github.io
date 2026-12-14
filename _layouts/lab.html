@@ -34,12 +34,15 @@ layout: compress
     {% include lab-footer.html %}
     {% include scripts.html %}
     <script>
-      // Play videos only while they are on screen (saves bandwidth on media-heavy pages).
+      /* Play videos only while they are on screen (saves bandwidth on media-heavy pages).
+         Use block comments only: the production build joins lines, so a line comment would disable the rest. */
       (function () {
         var vs = document.querySelectorAll("video.lab-autoplay");
-        if (!("IntersectionObserver" in window)) { vs.forEach(function (v) { v.play().catch(function () {}); }); return; }
+        /* Muted videos may autoplay; if the browser still blocks it (e.g. low-power mode), show controls so visitors can start it. */
+        function start(v) { v.muted = true; var p = v.play(); if (p) p.catch(function () { v.controls = true; }); }
+        if (!("IntersectionObserver" in window)) { vs.forEach(start); return; }
         var io = new IntersectionObserver(function (es) {
-          es.forEach(function (e) { if (e.isIntersecting) { e.target.play().catch(function () {}); } else { e.target.pause(); } });
+          es.forEach(function (e) { if (e.isIntersecting) { start(e.target); } else { e.target.pause(); } });
         }, { threshold: 0.25 });
         vs.forEach(function (v) { io.observe(v); });
       })();

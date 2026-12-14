@@ -55,7 +55,7 @@ subtitle: "Two complementary areas of computer vision for built and natural envi
 <p>See all <a href="{{ base_path }}/publications/">publications</a>.</p>
 
 <script>
-  // Tabs: one research area at a time, selected by #geospatial / #geometric.
+  /* Tabs: one research area at a time, selected by #geospatial / #geometric. */
   (function () {
     var tabs = [].slice.call(document.querySelectorAll(".lab-tabs [role=tab]"));
     var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("aria-controls")); });
