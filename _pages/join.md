@@ -121,4 +121,4 @@ More options are listed on Aalto's [Funding your doctoral studies](https://www.a
 
 </div>
 
-Email [{{ lab.email }}]({{ "mailto:" | append: lab.email }}) with your CV, a short description of your research interests, and the programme, scholarship, or fellowship you plan to apply to.
+Email {{ lab.email }} with your CV, a short description of your research interests, and the programme, scholarship, or fellowship you plan to apply to.

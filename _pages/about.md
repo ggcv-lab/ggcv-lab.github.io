@@ -38,6 +38,7 @@ redirect_from:
         <p><strong>{{ pi.name }}</strong><br>{{ pi.title }}</p>
       </div>
       <p><a href="{{ base_path }}/people/#{{ pi.id }}">Profile</a> · <a href="{{ base_path }}/files/CV_Gao.pdf">CV</a></p>
+      {% if pi.email %}<p class="lab-lead-email">Email: {{ pi.email }}</p>{% endif %}
     </div>
   </div>
 </div>

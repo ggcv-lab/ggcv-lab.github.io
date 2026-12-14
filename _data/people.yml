@@ -6,6 +6,7 @@ pi:
   name: Kyle Gao
   title: Tenure Track Assistant Professor of Geoinformatics
   photo: /images/profile.png
+  email: kyle.gao@aalto.fi
   roles:
     - Lab Lead
     - Associate Editor, IEEE Geoscience and Remote Sensing Letters
@@ -21,10 +22,6 @@ pi:
       url: https://scholar.google.ca/citations?user=F-NPRk0AAAAJ&hl=en
     - label: ORCID
       url: https://orcid.org/0000-0002-8320-6308
-    - label: GitHub
-      url: https://github.com/kyle-gao
-    - label: Email
-      url: mailto:kyle.gao@aalto.fi
 
 groups:
   - title: PhD Students

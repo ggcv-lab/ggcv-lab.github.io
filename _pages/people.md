@@ -15,6 +15,7 @@ title: "People"
     <ul class="pi-card__roles">{% for r in pi.roles %}<li>{{ r }}</li>{% endfor %}</ul>
     {{ pi.bio | markdownify }}
     <p class="pi-card__links">{% for l in pi.links %}<a href="{% if l.url contains '://' or l.url contains 'mailto:' %}{{ l.url }}{% else %}{{ base_path }}{{ l.url }}{% endif %}">{{ l.label }}</a>{% endfor %}</p>
+    {% if pi.email %}<p class="pi-card__email">Email: {{ pi.email }}</p>{% endif %}
   </div>
 </div>
 
