@@ -8,10 +8,6 @@
       <a href="{{ lab.university_url }}">{{ lab.university }}</a>, {{ lab.location }}</p>
     </div>
     <div>
-      <p class="lab-footer__head">Contact</p>
-      <p>{{ lab.email }}</p>
-    </div>
-    <div>
       <p class="lab-footer__head">Explore</p>
       <ul>{% for link in site.data.navigation.main %}<li><a href="{{ base_path }}{{ link.url }}">{{ link.title }}</a></li>{% endfor %}</ul>
     </div>

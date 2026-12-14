@@ -188,7 +188,7 @@ html[data-theme="dark"] .lab-brand__logo--dark { display: block; }
 
 /* Footer */
 .lab-footer { background: var(--global-footer-bg-color); border-top: 1px solid var(--global-border-color); font-size: .9em; padding-top: 2.5em; }
-.lab-footer__grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2em; }
+.lab-footer__grid { display: grid; grid-template-columns: 3fr 1fr; gap: 2em; }
 @media (max-width: 700px) { .lab-footer__grid { grid-template-columns: 1fr; } }
 .lab-footer p { margin: 0 0 .5em; }
 .lab-footer ul { list-style: none; margin: 0; padding: 0; }
