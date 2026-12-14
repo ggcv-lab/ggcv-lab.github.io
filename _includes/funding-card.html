@@ -1,0 +1,15 @@
+{% assign f = include.item %}
+<div class="fund-card">
+  <h4><a href="{{ f.url }}">{{ f.name }}</a></h4>
+  <dl>
+    <dt>Amount</dt>
+    <dd>{{ f.amount }}{% if f.amount_status %} {% include funding-tag.html status=f.amount_status %}{% endif %}</dd>
+    <dt>Next call</dt>
+    <dd>{{ f.deadline }}{% if f.deadline_status %} {% include funding-tag.html status=f.deadline_status %}{% endif %}</dd>
+    <dt>Who can apply</dt>
+    <dd>{{ f.eligibility }}</dd>
+    {% if f.hosting %}<dt>Hosting</dt>
+    <dd>{{ f.hosting }}</dd>{% endif %}
+  </dl>
+  {% if f.links %}<p class="fund-card__links">{% for l in f.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
+</div>

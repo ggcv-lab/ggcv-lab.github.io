@@ -12,7 +12,17 @@ redirect_from:
 <p class="lab-lead">The <strong>{{ lab.name }}</strong> is part of the <a href="{{ lab.group_url }}">{{ lab.group }}</a> in the {{ lab.department }} at <strong>{{ lab.university }}</strong>. We develop AI and computer vision methods for studying built and natural environments, from 3D reconstruction of cities to satellite monitoring of forests and croplands.</p>
 
 <h2>Research</h2>
-{% include research-cards.html %}
+<div class="lab-feature-grid">
+{% for area in site.data.research_areas %}{% assign demo = false %}{% for pr in area.projects %}{% if pr.id == lab.featured_project %}{% assign demo = pr %}{% endif %}{% endfor %}
+<section class="lab-feature">
+  {% if demo %}<iframe class="lab-demo" src="{{ base_path }}{{ demo.demo }}" title="{{ demo.title }}: interactive demo" loading="lazy" allow="fullscreen"></iframe>
+  {% elsif area.video and area.video != "" %}<video class="lab-autoplay" src="{{ base_path }}{{ area.video }}"{% if area.video_poster and area.video_poster != "" %} poster="{{ base_path }}{{ area.video_poster }}"{% endif %} muted loop playsinline preload="none"></video>{% endif %}
+  <h3><a href="{{ base_path }}/research/#{{ area.id }}">{{ area.title }}</a></h3>
+  <p>{{ area.tagline }}</p>
+  <p><a href="{{ base_path }}/research/#{{ area.id }}">More &rarr;</a></p>
+</section>
+{% endfor %}
+</div>
 
 <div class="lab-home-grid">
   <div>

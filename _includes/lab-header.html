@@ -3,6 +3,7 @@
   <div class="lab-container lab-header__inner">
     <a class="lab-brand" href="{{ base_path }}/">
       <img class="lab-brand__logo" src="{% if lab.logo != '' %}{{ base_path }}{{ lab.logo }}{% else %}{{ base_path }}/media/logo/logo-placeholder.svg{% endif %}" alt="{{ lab.name }} logo">
+      {% if lab.logo_dark and lab.logo_dark != '' %}<img class="lab-brand__logo lab-brand__logo--dark" src="{{ base_path }}{{ lab.logo_dark }}" alt="{{ lab.name }} logo">{% endif %}
       <span class="lab-brand__text">
         <span class="lab-brand__name">{{ lab.name }}</span>
         <span class="lab-brand__sub">{{ lab.group }} · {{ lab.university }}</span>

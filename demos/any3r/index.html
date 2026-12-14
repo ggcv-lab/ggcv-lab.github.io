@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Any3R: interactive results</title>
+  <!-- Embeds the "Interactive results" viewer of the Any3R project page.
+       All code and data load from the project site via <base>, so the embed follows its updates.
+       Source: https://github.com/Jingong-Chen/Any3R (gh-pages branch). -->
+  <base href="https://jingong-chen.github.io/Any3R/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="static/css/style.css">
+  <script type="importmap">
+    {"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                 "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+  </script>
+  <style>
+    html, body { height: 100%; margin: 0; overflow: hidden; background: transparent; }
+    section#gallery { padding: 0; max-width: none; height: 100%; }
+    .viewer-box { box-sizing: border-box; aspect-ratio: auto; height: 100%; max-height: none; box-shadow: none; }
+    .input-strip, .scene-picker { display: none; }  /* viewer only */
+    @media (max-width: 700px) { .viewer-info { display: none; } }  /* small embeds: keep the view clear */
+  </style>
+</head>
+<body>
+<section id="gallery" class="wide">
+  <div class="viewer-box">
+    <div class="viewer-canvas"></div>
+    <div class="viewer-info"></div>
+    <div class="viewer-status">Loading…</div>
+    <div class="viewer-tools">
+      <button class="tool btn-replay" title="Replay: add the views one by one"><i class="fas fa-play"></i></button>
+      <button class="tool btn-rotate on" title="Auto-rotate"><i class="fas fa-rotate"></i></button>
+      <button class="tool btn-cams on" title="Show cameras"><i class="fas fa-video"></i></button>
+      <button class="tool btn-gcut on" title="Cut the ceiling to look into the room" hidden><i class="fas fa-scissors"></i></button>
+      <button class="tool btn-reset" title="Reset view"><i class="fas fa-house"></i></button>
+      <button class="tool btn-full" title="Full screen"><i class="fas fa-expand"></i></button>
+      <label class="tool size" title="Point size"><i class="fas fa-circle-dot"></i><input class="size-slider" type="range" min="0.3" max="3" step="0.05" value="1"></label>
+    </div>
+    <div class="legend">
+      <span style="--c:#2f6db5">≤ 100°</span><span style="--c:#1a9e8f">180°</span><span style="--c:#e08a00">200°+</span><span style="--c:#7b4fbf">360°</span>
+    </div>
+  </div>
+  <div class="input-strip"></div>
+  <div class="scene-picker"></div>
+</section>
+<script type="module" src="static/js/main.js"></script>
+</body>
+</html>

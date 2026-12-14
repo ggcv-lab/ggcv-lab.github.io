@@ -1,0 +1,10 @@
+{% include base_path %}{% assign pr = include.pr %}
+<div class="lab-project" id="{{ pr.id }}">
+  <h3>{{ pr.title }}</h3>
+  <p>{{ pr.text }}</p>
+  <p class="lab-project__links">{% for l in pr.links %}<a class="lab-btn lab-btn--solid" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+  {% if pr.demo %}
+  <iframe class="lab-demo" src="{{ base_path }}{{ pr.demo }}" title="{{ pr.title }}: interactive demo" loading="lazy" allow="fullscreen"></iframe>
+  {% if pr.demo_note %}<p class="lab-project__note">{{ pr.demo_note }}</p>{% endif %}
+  {% endif %}
+</div>

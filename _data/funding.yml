@@ -1,0 +1,120 @@
+# External funding for PhD students and postdocs joining the lab (Join Us page).
+# status: confirmed = read on the funder or Aalto page; expected = based on last year's call;
+#         unverified = third-party figure; planned = announced by the funder but not yet open.
+as_of: 14 December 2026
+
+admission_windows_2026:
+  - 3 Dec 2025 to 27 Jan
+  - 28 Jan to 5 May
+  - 4 Jun to 8 Sep
+  - 9 Sep to 3 Nov
+
+phd_finland:
+  - name: Finnish Foundation for Technology Promotion (TES)
+    url: https://tekniikanedistamissaatio.fi/apurahat/jatko-opiskelijoiden-apurahat/
+    amount: Up to EUR 26,600 per year, full time
+    amount_status: confirmed
+    deadline: 14 Jan to 11 Feb 2027
+    deadline_status: confirmed
+    eligibility: Accepted into doctoral education at a Finnish university.
+    links:
+      - label: Application service
+        url: https://tes.rimbert.fi/
+  - name: Finnish Cultural Foundation (SKR)
+    url: https://skr.fi/?p=26961
+    amount: EUR 34,000 per year, full time (early career), up to 4 years
+    amount_status: confirmed
+    deadline: October 2027 (one round per year; 2026 round 15 to 30 Oct)
+    deadline_status: expected
+    eligibility: Finnish citizens, and people residing or operating in Finland.
+  - name: Maj and Tor Nessling Foundation
+    url: https://nessling.fi/en/instructions-doctoral-thesis/
+    amount: EUR 32,000 per year (EUR 2,666 per month), full time, 2 to 4 years
+    amount_status: confirmed
+    deadline: August to September 2027 (2026 call opened 17 Aug)
+    deadline_status: expected
+    eligibility: Non-Finnish citizens need a Finnish research affiliation and must live or work in Finland. The research must support a sustainability transformation that protects natural systems (for example urban or forest LiDAR, or building stock).
+  - name: Jenny and Antti Wihuri Foundation
+    url: https://wihurinrahasto.fi/en/general-grant-call/
+    amount: Living-cost grants have ranged from EUR 8,000 to 36,000 per year
+    amount_status: unverified
+    deadline: Spring 2027 (2026 call 9 to 31 May)
+    deadline_status: expected
+    eligibility: Projects led by Finnish applicants and mainly in Finland, or with a strong connection to Finnish society. Medicine and biomedicine are excluded.
+  - name: KAUTE Foundation (technology and economics)
+    url: https://kaute.fi/
+    amount: About EUR 26,000 to 27,000 for a 12-month working grant
+    amount_status: unverified
+    deadline: Late January 2027 (2026 deadline 30 Jan)
+    deadline_status: expected
+    eligibility: Applicants based in Finland, in economics or technical sciences.
+
+postdoc_finland:
+  - name: Alfred Kordelin Foundation (postdoc science grant)
+    url: https://kordelin.fi/en/grants/august-application/science/
+    amount: EUR 45,000 for 12 to 18 months of full-time work
+    amount_status: confirmed
+    deadline: 15 to 31 August 2027
+    deadline_status: expected
+    eligibility: Doctorate from a Finnish university, diploma less than 2 years old, and working in Finland if not a Finnish citizen. Technical sciences are included. Not for postdocs with a PhD from outside Finland.
+  - name: Finnish Cultural Foundation (SKR)
+    url: https://skr.fi/?p=26961
+    amount: EUR 38,000 per year (mid-career, postdoctoral stage), up to 4 years
+    amount_status: confirmed
+    deadline: October 2027
+    deadline_status: expected
+    eligibility: Residing or operating in Finland, or a clear, strong connection to Finland.
+  - name: Maj and Tor Nessling Foundation (postdoc)
+    url: https://nessling.fi/en/instructions-postdoc/
+    amount: EUR 36,000 per year (EUR 3,000 per month), up to 2 years
+    amount_status: confirmed
+    deadline: August to September 2027
+    deadline_status: expected
+    eligibility: PhD completed within 5 years. Non-Finnish citizens need a Finnish research affiliation and must live or work in Finland. The research needs a sustainability framing.
+  - name: Ella and Georg Ehrnrooth Foundation
+    url: https://research.fi/en/results/funding-call/14418
+    amount: EUR 32,000 to 36,000 per year
+    amount_status: unverified
+    deadline: 1 January to 28 February 2027
+    deadline_status: expected
+    eligibility: Primarily early-career postdocs. Medical sciences, mathematics, physics and chemistry are excluded.
+  - name: KAUTE Foundation (technology and economics)
+    url: https://kaute.fi/
+    amount: About EUR 28,000 to 32,000 for a 12-month postdoc working grant
+    amount_status: unverified
+    deadline: Late January 2027
+    deadline_status: expected
+    eligibility: PhD within 5 years, applicant based in Finland.
+  - name: Jenny and Antti Wihuri Foundation
+    url: https://wihurinrahasto.fi/en/general-grant-call/
+    amount: See the foundation's yearly guidelines
+    deadline: Spring 2027 (2026 call 9 to 31 May)
+    deadline_status: expected
+    eligibility: Up to 5 years after the dissertation, with projects mainly in Finland.
+
+postdoc_international:
+  - name: MSCA Postdoctoral Fellowships
+    url: https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027
+    amount: Salary, research costs and mobility allowances for 12 to 24 months; no host co-funding required
+    deadline: Opens 7 Apr 2027, closes 8 Sep 2027 (dates still marked TBC by the EU)
+    deadline_status: confirmed
+    eligibility: PhD holders of any nationality. You must not have lived or worked in the host country (Finland) for more than 12 months in the 36 months before the deadline, and have at most 8 years of research experience since the PhD (2026 call rules). Contact us well before the deadline to agree the host details.
+  - name: Research Council of Finland, Academy Research Fellowship
+    url: https://www.aka.fi/en/research-funding/apply-for-funding/calls-for-applications/
+    amount: 4 years of salary plus a team and research costs, up to EUR 700,000
+    amount_status: confirmed
+    deadline: Next call planned for autumn 2027 (the latest call closed 11 Nov 2026)
+    deadline_status: planned
+    eligibility: First doctorate completed 2 to 7 years before the start of the calendar year closest to the deadline; no nationality restriction, and also open to applicants already in Finland. The host commits to full-time employment, and the host co-funding must be agreed before you submit.
+    hosting: The host agreement is at the department level, and you will establish your own research group at Aalto.
+
+calendar:
+  - {date: "14 Jan to 11 Feb 2027", scheme: TES, for: PhD, status: confirmed}
+  - {date: "Late Jan 2027", scheme: KAUTE, for: "PhD, postdoc", status: expected}
+  - {date: "1 Jan to 28 Feb 2027", scheme: Ella and Georg Ehrnrooth, for: Postdoc, status: expected}
+  - {date: "7 Apr to 8 Sep 2027", scheme: MSCA Postdoctoral Fellowships, for: "Postdoc, international", status: confirmed}
+  - {date: "Spring 2027 (May)", scheme: Wihuri, for: "PhD, postdoc", status: expected}
+  - {date: "15 to 31 Aug 2027", scheme: Kordelin, for: Postdoc, status: expected}
+  - {date: "Aug to Sep 2027", scheme: Nessling, for: "PhD, postdoc", status: expected}
+  - {date: "Autumn 2027", scheme: Academy Research Fellowship, for: Postdoc, status: planned}
+  - {date: "Oct 2027", scheme: SKR, for: "PhD, postdoc", status: expected}

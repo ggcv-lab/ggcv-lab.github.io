@@ -1,7 +1,33 @@
 # Research areas shown on the Home and Research pages.
-# Media: leave a path empty ("") to show a placeholder. Put files in media/research/<area>/,
+# Media: leave a path empty ("") to show a placeholder. With a video and no research_image,
+# the Research page shows the video alone; the cover is used on the Home page. Put files in media/research/<area>/,
 # e.g. cover: /media/research/geometric/cover.jpg, video: /media/research/geometric/demo.mp4
 # selected: bib keys from cv_latex/refs.bib (see "key" in _data/publications.yml).
+
+- id: geospatial
+  title: Geospatial Computer Vision
+  tagline: AI methods for studying satellite images and other large-scale geospatial data.
+  focus:
+    - Geospatial foundation models and embeddings
+    - Efficient on-board object detection for satellites
+    - Optical, multispectral, and SAR imagery
+  applications:
+    - Wildfire and disaster monitoring
+    - Crop monitoring
+    - Surveying of natural environments
+    - Arctic monitoring
+  cover: "/media/research/geospatial/field-boundaries-cover.jpg"
+  video: "/media/research/geospatial/field-boundaries.mp4"
+  video_poster: "/media/research/geospatial/field-boundaries-poster.jpg"
+  videos:           # Research page: shown side by side (the home page uses "video" above)
+    - src: /media/research/geospatial/field-boundaries.mp4
+      poster: /media/research/geospatial/field-boundaries-poster.jpg
+      caption: 'Geospatial foundation model and embeddings towards global mapping: collaboration with the <a href="https://geotessera.org/">TESSERA project</a>, University of Cambridge.'
+    - src: /media/research/geospatial/arctic-sar.mp4
+      poster: /media/research/geospatial/arctic-sar-poster.jpg
+      caption: "Computer vision for remote sensing, self-supervised learning and visual representations, and neural architecture design for wildfire, cropland, and Arctic research, in collaboration with the University of Waterloo and the University of Calgary."
+      credit: "RADARSAT Constellation Mission Imagery © Government of Canada (2019–2021). RADARSAT is an official mark of the Canadian Space Agency."
+  selected: ["pr20262", "J26", "j38", "J32", "J21", "pr20264", "2"]
 
 - id: geometric
   title: Geometric Computer Vision
@@ -15,23 +41,59 @@
     - Large-scale 3D modelling of cities
     - Autonomous systems
     - Physical AI
-  cover: ""         # /media/research/geometric/cover.jpg
-  video: ""         # /media/research/geometric/demo.mp4
-  video_poster: ""  # /media/research/geometric/demo-poster.jpg
+  cover: "/media/research/geometric/any3r/teaser_poster.jpg"
+  research_media: false   # no image/video row on the Research page (Any3R demo instead)
   selected: ["prxiong2026integerplusplus", "J33", "J30", "J23", "c16", "pr20261"]
-
-- id: geospatial
-  title: Geospatial Computer Vision
-  tagline: AI methods for studying satellite images and other large-scale geospatial data.
-  focus:
-    - Geospatial foundation models and embeddings
-    - Efficient on-board object detection for satellites
-    - Optical, multispectral, and SAR imagery
-  applications:
-    - Wildfire and disaster monitoring
-    - Crop monitoring
-    - Surveying of natural environments
-  cover: ""         # /media/research/geospatial/cover.jpg
-  video: ""         # /media/research/geospatial/demo.mp4
-  video_poster: ""  # /media/research/geospatial/demo-poster.jpg
-  selected: ["pr20262", "J26", "j38", "J32", "J21", "pr20264", "2"]
+  projects:
+    - id: any3r
+      title: "Any3R: Feedforward 3D Reconstruction from Any Camera Type"
+      text: >-
+        Any3R is a feed-forward geometry foundation model that recovers dense scene geometry and camera
+        poses from any mix of central cameras, including pinhole, fisheye beyond 180°, and 360° panoramas,
+        in a single forward pass. It conditions the network on the dense ray field, using angular
+        coordinates for positional encoding and solid-angle weighting for point supervision, so one set of
+        weights serves all camera models without lens-specific retraining. On a benchmark of eight central
+        cameras across three datasets, Any3R is the most consistently accurate method.
+      demo: /demos/any3r/
+      demo_note: "Drag to orbit, right-drag to pan, scroll to zoom. Example data from PanoCity and FIORD (CC BY 4.0)."
+      links:
+        - label: Project page
+          url: https://jingong-chen.github.io/Any3R/
+        - label: Paper
+          url: https://arxiv.org/abs/2610.36150
+        - label: Code
+          url: https://github.com/Jingong-Chen/Any3R
+        - label: Model
+          url: https://huggingface.co/Jingong/Any3R
+  gallery:
+    - title: "VG3R: Video Generation Model for Feed-Forward 3D Reconstruction"
+      video: /media/research/geometric/VG3R.mp4
+      poster: /media/research/geometric/VG3R-poster.jpg
+      caption: A video generation model (Wan2.1 with LoRA) repurposed as a feed-forward 3D reconstruction backbone, predicting depth and camera poses from an input video.
+      links:
+        - label: Project page
+          url: https://kth-rpl.github.io/VG3R/
+        - label: Paper
+          url: https://arxiv.org/abs/2611.28520
+        - label: Code
+          url: https://github.com/KTH-RPL/VG3R
+    - title: "GradSplat: Gradients Inside the Forward Pass for Feed-Forward 3D Gaussian Splatting"
+      video: /media/research/geometric/GradSplat.mp4
+      poster: /media/research/geometric/GradSplat-poster.jpg
+      caption: GradSplat refines its own 3D Gaussians with gradient-conditioned updates inside one forward pass, shown zero-shot on drone scenes.
+      links:
+        - label: Project page
+          url: https://jingong-chen.github.io/GradSplat/
+        - label: Paper
+          url: https://arxiv.org/abs/2610.38951
+        - label: Code
+          url: https://github.com/Jingong-Chen/GradSplat
+    - title: "TweenGS: Supervising 4D Gaussians Between Captured Frames"
+      video: /media/research/geometric/4DGSHuman.mp4
+      poster: /media/research/geometric/4DGSHuman-poster.jpg
+      caption: TweenGS reduces 4D Gaussian splatting errors at unobserved timestamps. It supervises each interval's Gaussians with interpolated frames whose motion is corrected onto the curved paths implied by the nearest captured frames, and needs the interpolator only during training.
+      links:
+        - label: Project page
+          url: https://jingong-chen.github.io/TweenGS/
+        - label: Paper
+          url: https://arxiv.org/abs/2612.00762

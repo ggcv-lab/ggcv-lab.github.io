@@ -2,10 +2,11 @@
 <figure class="media-figure">
 {% if include.src and include.src != "" %}
   {% if kind == "video" %}
-  <video src="{{ base_path }}{{ include.src }}"{% if include.poster and include.poster != "" %} poster="{{ base_path }}{{ include.poster }}"{% endif %} autoplay muted loop playsinline controls></video>
+  <video class="lab-autoplay" src="{{ base_path }}{{ include.src }}"{% if include.poster and include.poster != "" %} poster="{{ base_path }}{{ include.poster }}"{% endif %} muted loop playsinline preload="none" controls></video>
   {% else %}
   <img src="{{ base_path }}{{ include.src }}" alt="{{ include.alt }}" loading="lazy">
   {% endif %}
+  {% if include.caption or include.credit %}<figcaption>{{ include.caption }}{% if include.credit %}<span class="media-credit">{{ include.credit }}</span>{% endif %}</figcaption>{% endif %}
 {% else %}
   <img src="{{ base_path }}/media/placeholders/{{ kind }}-placeholder.svg" alt="{{ kind }} placeholder" loading="lazy">
   {% if include.hint %}<figcaption>Placeholder: add <code>{{ include.hint }}</code></figcaption>{% endif %}

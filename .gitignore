@@ -18,3 +18,7 @@ package-lock.json
 
 # Ignore folders related to IDEs
 .vscode/
+
+# macOS and local working files
+.DS_Store
+Claude outputs/

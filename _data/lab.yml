@@ -10,9 +10,13 @@ location: Espoo, Finland
 email: kyle.gao@aalto.fi
 tagline: AI and computer vision for studying built and natural environments.
 # Media: leave "" to show a placeholder.
-logo: ""          # /media/logo/logo.svg (or .png), shown in the header
+logo: "/media/logo/ggcv-logo.svg"            # shown in the header
+logo_dark: "/media/logo/ggcv-logo-dark.svg"  # used with the dark theme
 hero_image: ""    # /media/hero.jpg, wide image (about 2400 x 900 px)
 hero_video: ""    # /media/hero.mp4, short muted loop; hero_image is used as its poster
 # Page banners: wide images (about 2400 x 500 px) in media/banners/.
 # A page can set its own with "banner: /media/banners/<name>.jpg" in its front matter.
-default_banner: ""
+default_banner: "/media/banners/filmstrip.jpg"
+# Project (id in _data/research_areas.yml) whose interactive demo appears on the Home page.
+featured_project: any3r
+default_research_area: geometric   # tab shown when /research/ is opened without #geospatial or #geometric

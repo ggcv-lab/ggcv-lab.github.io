@@ -23,7 +23,7 @@ title: "People"
 <div class="people-grid">
   {% for m in g.members %}
   <div class="person">
-    <img src="{% if m.photo and m.photo != '' %}{{ base_path }}{{ m.photo }}{% else %}{{ base_path }}/media/placeholders/person-placeholder.svg{% endif %}" alt="{{ m.name }}">
+    {% if m.photo and m.photo != '' %}<img src="{{ base_path }}{{ m.photo }}" alt="{{ m.name }}">{% endif %}
     <p class="person__name">{{ m.name }}</p>
     <p class="person__role">{{ m.role }}</p>
     {% if m.note %}<p class="person__note">{% if m.note_url %}<a href="{{ m.note_url }}">{{ m.note }}</a>{% else %}{{ m.note }}{% endif %}</p>{% endif %}
