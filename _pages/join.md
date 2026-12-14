@@ -53,6 +53,7 @@ Master's programmes at Aalto University are course-based. We therefore only supe
 - Aalto does not offer general PhD scholarships. Doctoral studies are **free of tuition fees**.
 - Doctoral application periods in 2026: {% for w in fund.admission_windows_2026 %}{{ w }}{% unless forloop.last %}; {% endunless %}{% endfor %}. The 2027 periods are not yet published and are expected to follow the same pattern (January, May, September, November).
 - The application needs a **funding plan** (source, amount, start and end dates) and a supervising professor who has agreed beforehand.
+- **China Scholarship Council (CSC) scholarships are not allowed by Aalto University**, so they cannot be used as a funding plan.
 - **Direct route:** contact us directly. A position in the lab can start as soon as your scholarship starts, without waiting for the next application period. The formal study-right application still follows the periods above.
 
 See [how to apply for doctoral studies](https://www.aalto.fi/en/doctoral-education/how-to-apply-for-doctoral-studies) for the full requirements.
@@ -84,7 +85,7 @@ See [how to apply for doctoral studies](https://www.aalto.fi/en/doctoral-educati
 </div>
 
 <h4 class="fund-group">Applying from abroad</h4>
-<p class="fund-note">We know of no Finnish scheme that international students can win from abroad to fund a full PhD stipend at Aalto. External scholarships, for example from your home country, are welcome.</p>
+<p class="fund-note">We know of no Finnish scheme that international students can win from abroad to fund a full PhD stipend at Aalto. External scholarships, for example from your home country, are welcome, with the exception of China Scholarship Council (CSC) scholarships, which Aalto University does not allow.</p>
 
 <h3 id="funding-postdoc">Postdocs</h3>
 
