@@ -51,8 +51,7 @@ Master's programmes at Aalto University are course-based. We therefore only supe
 ### PhD students
 
 - Aalto does not offer general PhD scholarships. Doctoral studies are **free of tuition fees**.
-- The study right is applied for through the [Aalto Doctoral Programme in Engineering](https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-engineering), separately from funding. Applications open **four times a year**, with decisions in about a month.
-- 2026 application periods: {% for w in fund.admission_windows_2026 %}{{ w }}{% unless forloop.last %}; {% endunless %}{% endfor %}. The 2027 periods are not yet published and are expected to follow the same pattern (January, May, September, November).
+- Doctoral application periods in 2026: {% for w in fund.admission_windows_2026 %}{{ w }}{% unless forloop.last %}; {% endunless %}{% endfor %}. The 2027 periods are not yet published and are expected to follow the same pattern (January, May, September, November).
 - The application needs a **funding plan** (source, amount, start and end dates) and a supervising professor who has agreed beforehand.
 - **Direct route:** contact us directly. A position in the lab can start as soon as your scholarship starts, without waiting for the next application period. The formal study-right application still follows the periods above.
 
@@ -63,8 +62,9 @@ See [how to apply for doctoral studies](https://www.aalto.fi/en/doctoral-educati
 
 ### Postdocs
 
-- There are no admission rounds. A postdoc joins through a **host agreement**, and the fellowship application is the way in. For most fellowships the lab is the host. For the Academy Research Fellowship the host agreement is at the department level, and you establish your own research group at Aalto.
-- Fellowships paid through Aalto, such as the Academy Research Fellowship and MSCA Postdoctoral Fellowships, need host support agreed **before submission**. Contact us well before the deadline.
+- There are no admission rounds. A postdoc joins through a **host agreement**, and the fellowship application is the way in.
+- **MSCA Postdoctoral Fellowships:** contact us well before the deadline so that the host details can be agreed.
+- **Academy Research Fellowship:** a department-level hire. The host agreement is made with the department, and fellows establish their own research group at Aalto.
 
 </div>
 </div>
